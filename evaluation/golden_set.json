@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the internship duration and work schedule?",
+    "answer": "The internship lasts 3–6 months and requires six days a week, Monday through Saturday.",
+    "expected_terms": ["3–6 months", "6 days", "Mon", "Sat"]
+  },
+  {
+    "question": "Which vector database options are acceptable for the assessment?",
+    "answer": "The assessment suggests hosted options such as Pinecone, Weaviate, Qdrant, Supabase pgvector, or Zilliz.",
+    "expected_terms": ["Pinecone", "Weaviate", "Qdrant", "Supabase", "Zilliz"]
+  },
+  {
+    "question": "What chunk size and overlap should the RAG application target?",
+    "answer": "Chunks should be approximately 800–1,200 tokens with 10–15% overlap.",
+    "expected_terms": ["800", "1,200", "10", "15"]
+  },
+  {
+    "question": "What must happen to retrieved chunks before the answer is generated?",
+    "answer": "Retrieve the top-K chunks, rerank them, and then use the relevant context to generate the answer.",
+    "expected_terms": ["top-k", "rerank", "context"]
+  },
+  {
+    "question": "What should the application do when retrieved context is insufficient?",
+    "answer": "It should say it does not have enough information rather than hallucinating an answer.",
+    "expected_terms": ["not have enough information", "hallucinating"]
+  }
+]
